@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+
+data/**/*.db
+data/raw/
+
+app/frontend/node_modules/
+app/frontend/.next/
+app/frontend/out/
+
+.env
+.env.local
+
+*.html
